@@ -9,7 +9,7 @@
 
 ---
 
-### 🐍 GitHub Contribution Snake
+### 🐍 GitHub Contribution
 
 ![snake](snake.svg)
 
